@@ -1,6 +1,6 @@
-# Checksum: MTc5NjYyMTkxNwo=
+# Checksum: MTc5NjcyMTU2NAo=
 # Title: Zhijie's CNACCList for v2rayN
-# Version: 1.0.0-20261207-1
-# TimeUpdated: 2026-12-07T05:38:37+00:00
+# Version: 1.0.0-20261208-3
+# TimeUpdated: 2026-12-08T09:19:24+00:00
 # Expires: 3 hours (update frequency)
 # Homepage: https://github.com/hezhijie0327/GFWList2PAC
