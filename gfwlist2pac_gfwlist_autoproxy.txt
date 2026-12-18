@@ -1,7 +1,7 @@
 [AutoProxy 0.2.9]
-! Checksum: MTc5NzQ4MDY4Mgo=
+! Checksum: MTc5NzU2NDcxMAo=
 ! Title: Zhijie's GFWList for Auto Proxy
-! Version: 1.0.0-20261217-1
-! TimeUpdated: 2026-12-17T04:11:22+00:00
+! Version: 1.0.0-20261218-1
+! TimeUpdated: 2026-12-18T03:31:50+00:00
 ! Expires: 3 hours (update frequency)
 ! Homepage: https://github.com/hezhijie0327/GFWList2PAC
