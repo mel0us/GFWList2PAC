@@ -1,7 +1,7 @@
 [AutoProxy 0.2.9]
-! Checksum: MTc5NzgyMzgwOAo=
+! Checksum: MTc5NzkxNTgzNQo=
 ! Title: Zhijie's CNACCList for Auto Proxy
-! Version: 1.0.0-20261221-1
-! TimeUpdated: 2026-12-21T03:30:08+00:00
+! Version: 1.0.0-20261222-1
+! TimeUpdated: 2026-12-22T05:03:55+00:00
 ! Expires: 3 hours (update frequency)
 ! Homepage: https://github.com/hezhijie0327/GFWList2PAC
