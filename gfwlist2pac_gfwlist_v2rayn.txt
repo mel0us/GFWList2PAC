@@ -1,6 +1,6 @@
-# Checksum: MTc5ODA4NjQ5NAo=
+# Checksum: MTc5ODE3MTYxNwo=
 # Title: Zhijie's GFWList for v2rayN
-# Version: 1.0.0-20261224-1
-# TimeUpdated: 2026-12-24T04:28:14+00:00
+# Version: 1.0.0-20261225-1
+# TimeUpdated: 2026-12-25T04:06:57+00:00
 # Expires: 3 hours (update frequency)
 # Homepage: https://github.com/hezhijie0327/GFWList2PAC
